@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VJTI Canteen - Login</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <h1>VJTI Canteen Discussion Board</h1>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required autocomplete="off" placeholder="Enter username">
+                    <small style="color: #666; font-size: 12px; display: block; margin-top: 5px;">
+                        Students do not need a password. Just choose a username to login!
+                    </small>
+                </div>
+                <div class="form-group" id="passwordGroup" style="display: none;">
+                    <label for="password">Password (Admin only)</label>
+                    <input type="password" id="password" name="password" autocomplete="off" placeholder="Enter admin password">
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+    </div>
+    <script src="/js/auth.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VJTI Canteen - Chatroom</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="dishName">Dish Chatroom</h1>
+            <div class="user-info">
+                <span id="usernameDisplay"></span>
+                <a href="/dashboard" class="btn btn-secondary">Back to Dashboard</a>
+            </div>
+        </header>
+
+        <div class="chatroom-info">
+            <div class="info-item">
+                <strong>Wait Time:</strong> <span id="waitTime">-</span>
+            </div>
+            <div class="info-item">
+                <strong>Average Rating:</strong> <span id="averageRating">-</span>
+            </div>
+            <div class="info-item">
+                <strong>Your Rating:</strong>
+                <div class="rating-stars" id="ratingStars">
+                    <span class="star" data-rating="1">☆</span>
+                    <span class="star" data-rating="2">☆</span>
+                    <span class="star" data-rating="3">☆</span>
+                    <span class="star" data-rating="4">☆</span>
+                    <span class="star" data-rating="5">☆</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div id="messagesContainer" class="messages-container"></div>
+            <form id="messageForm" class="message-form">
+                <input type="text" id="messageInput" placeholder="Type your message..." required autocomplete="off">
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+        </div>
+    </div>
+    <script src="/js/chatroom.js"></script>
+</body>
+</html>
+

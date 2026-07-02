@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VJTI Canteen - Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>VJTI Canteen Discussion Board</h1>
+            <div class="user-info">
+                <span id="usernameDisplay"></span>
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </div>
+        </header>
+
+        <div id="adminPanel" class="admin-panel" style="display: none;">
+            <h2>Admin Panel</h2>
+            <form id="addDishForm">
+                <input type="text" id="dishName" placeholder="Dish Name" required>
+                <select id="dishCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Meals">Meals</option>
+                    <option value="Drinks">Drinks</option>
+                    <option value="Refreshments">Refreshments</option>
+                    <option value="Chinese">Chinese</option>
+                </select>
+                <select id="dishWaitTime" required>
+                    <option value="">Select Wait Time</option>
+                    <option value="3 minutes">3 minutes</option>
+                    <option value="7 minutes">7 minutes</option>
+                    <option value="more than 15 minutes">more than 15 minutes</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Add Dish</button>
+            </form>
+        </div>
+
+        <section class="trending-section">
+            <h2>🔥 Top 5 Trending</h2>
+            <div id="trendingDishes" class="dishes-grid"></div>
+        </section>
+
+        <section class="category-section">
+            <h2>🍽️ Meals</h2>
+            <div id="mealsDishes" class="dishes-grid"></div>
+        </section>
+
+        <section class="category-section">
+            <h2>🥤 Drinks</h2>
+            <div id="drinksDishes" class="dishes-grid"></div>
+        </section>
+
+        <section class="category-section">
+            <h2>🍔 Refreshments</h2>
+            <div id="refreshmentsDishes" class="dishes-grid"></div>
+        </section>
+
+        <section class="category-section">
+            <h2>🥢 Chinese</h2>
+            <div id="chineseDishes" class="dishes-grid"></div>
+        </section>
+    </div>
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>
+
